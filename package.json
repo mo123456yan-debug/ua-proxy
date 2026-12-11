@@ -1,0 +1,13 @@
+{
+  "name": "ua-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reverse proxy that hides WeChat traces and serves embedded pages as Chrome",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
