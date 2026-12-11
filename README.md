@@ -1,5 +1,10 @@
 # ua-proxy · 部署到 Altare
 
+[![Deploy on Altare](https://deploy.altare.gg/mo123456yan-debug/ua-proxy.svg)](https://deploy.altare.gg/mo123456yan-debug/ua-proxy)
+
+> **一键部署入口**：https://deploy.altare.gg/mo123456yan-debug/ua-proxy
+> 在已登录 Altare 的浏览器打开它，会自动预填本仓库，确认后即开始部署。
+
 独立可部署的 **Node.js 零依赖反向代理**，用于解决「微信 WebView 里 iframe 内嵌的页面仍能检测到微信」。
 
 源码来自 `redirect-site/proxy/server.js`，逻辑一致，额外做了三处适配：
